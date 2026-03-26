@@ -1,0 +1,15 @@
+bank:
+scope:           # solo 或 group（决定业务方案用哪套模板）
+language: zh
+target_chars:
+  default: 200
+  02_change_reason: 180
+  07_market_data/cds: 160
+
+run:
+  - 01_business_plan
+  - 02_change_reason
+  - 03_client_profile/equity
+  - 03_client_profile/management
+  - 07_market_data/cds
+  - 07_market_data/equity

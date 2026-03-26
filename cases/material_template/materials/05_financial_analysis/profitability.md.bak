@@ -1,0 +1,166 @@
+## 盈利能力分析｜Profitability Materials（NotebookLM · 表结构强制版）
+
+请基于年报、合并利润表（P&L）、财报附注、分部信息披露及管理层讨论（MD&A），
+**严格按照以下 TABLE_ID 要求输出内容**。
+
+⚠️ 重要规则（必须遵守）：
+- 所有“表格类信息”必须以 `TABLE_ID:` 开头，且'TABLE_ID'必须顶格
+- 每一个 TABLE_ID 后必须紧跟一个 **标准 Markdown 表格（pipe table）**
+- 不得省略 TABLE_ID，不得用自然段替代表格
+- 不得自行计算同比、占比、差额
+- 当期与上期如分散在不同披露中，**请合并到同一张表**
+- 表外的解释性内容，统一放在【文字附注说明】小节
+
+---
+
+## 一、合并口径利润表（完整 P&L）
+
+TABLE_ID: PL_CONSOLIDATED
+
+请提供**完整合并口径利润表**，至少包含以下项目（如原表更多，可完整保留）：
+
+| Item (as disclosed) | Current Period | Prior Period | Currency |
+|---|---:|---:|---|
+| Net banking income / Operating income / Total income |  |  |  |
+| Net interest income |  |  |  |
+| Net fee and commission income |  |  |  |
+| Trading income / Net trading result |  |  |  |
+| Other operating income |  |  |  |
+| Operating expenses |  |  |  |
+| Staff expenses |  |  |  |
+| Other administrative expenses |  |  |  |
+| Depreciation / amortisation / impairment |  |  |  |
+| Cost of risk / impairment losses |  |  |  |
+| Profit before tax |  |  |  |
+| Net profit |  |  |  |
+
+---
+
+## 二、关键利润表科目标识（口径映射，不计算）
+
+TABLE_ID: PL_KEY_LINE_MAPPING
+
+请明确以下分析口径在利润表中的**对应行名称**：
+
+| Analysis Concept | P&L Line Name (as disclosed) |
+|---|---|
+| Operating income concept used in analysis |  |
+| Net interest income |  |
+| Fee and commission income (net) |  |
+| Trading income |  |
+| Operating expenses |  |
+| Staff expenses |  |
+| Other administrative expenses |  |
+| Depreciation / amortisation / impairment |  |
+| Cost of risk / credit impairment |  |
+| Net profit |  |
+
+---
+
+## 三、净利息收入明细表（当期 + 上期）
+
+TABLE_ID: NII_BREAKDOWN
+
+| Item | Current Period | Prior Period | Currency |
+|---|---:|---:|---|
+| Interest income – total |  |  |  |
+| └─ Loans and money market |  |  |  |
+| └─ Securities portfolio |  |  |  |
+| Interest expense – total |  |  |  |
+| └─ Customer deposits |  |  |  |
+| └─ Debt securities / other funding |  |  |  |
+
+---
+
+## 四、手续费及佣金收入明细（重点）
+
+TABLE_ID: FEE_COMMISSION_BREAKDOWN
+
+| Item | Current Period | Prior Period | Currency |
+|---|---:|---:|---|
+| Fee and commission income – total |  |  |  |
+| └─ Payments & transaction services |  |  |  |
+| └─ Securities trading / brokerage |  |  |  |
+| └─ Asset management / wealth |  |  |  |
+| └─ Cross-border / other services |  |  |  |
+| Fee and commission expenses – total |  |  |  |
+
+---
+
+## 五、交易性收入明细（如披露）
+
+TABLE_ID: TRADING_INCOME_BREAKDOWN
+
+| Item | Current Period | Prior Period | Currency |
+|---|---:|---:|---|
+| Trading income – total |  |  |  |
+| └─ Securities |  |  |  |
+| └─ Derivatives |  |  |  |
+| └─ FX |  |  |  |
+
+---
+
+## 六、营业费用（三大经典科目，仅此三项）
+
+TABLE_ID: OPERATING_EXPENSES_CORE
+
+| Expense Category | Current Period | Prior Period | Currency |
+|---|---:|---:|---|
+| Staff expenses |  |  |  |
+| Other administrative expenses |  |  |  |
+| Depreciation / amortisation / impairment |  |  |  |
+
+---
+
+## 七、风险成本 / 信用减值损失
+
+TABLE_ID: COST_OF_RISK
+
+| Item | Current Period | Prior Period | Currency |
+|---|---:|---:|---|
+| Cost of risk / credit impairment losses |  |  |  |
+
+| Disclosure detail | Description |
+|---|---|
+| P&L position (before/after operating income) |  |
+
+---
+
+## 八、分部信息中的“收入类”指标
+
+TABLE_ID: SEGMENT_INCOME
+
+| Segment | Income Metric Name (as disclosed) | Current Period | Prior Period | Currency |
+|---|---|---:|---:|---|
+| Segment 1 |  |  |  |  |
+| Segment 2 |  |  |  |  |
+| Segment 3 (if any) |  |  |  |  |
+
+---
+
+## 九、关键盈利比率（仅抽取）
+
+TABLE_ID: PROFITABILITY_RATIOS
+
+| Ratio | Current Period | Prior Period | Definition (if disclosed) |
+|---|---:|---:|---|
+| ROE / ROAE |  |  |  |
+| Cost-income ratio (CIR) |  |  |  |
+
+---
+
+## 十、文字附注说明（仅文字，不得表格）
+
+### 【文字附注说明】
+
+请补充与上述表格直接对应的**解释性披露文字**，包括但不限于：
+- 净息收入变动原因
+- 手续费收入结构与业务模式说明
+- 交易收入波动原因
+- 成本变化（人员、IT、一次性费用）
+- 风险成本变化原因
+- 分部收入变化的业务背景
+
+⚠️ 本节不得出现表格，仅允许自然段文字。
+
+
